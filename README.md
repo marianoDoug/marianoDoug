@@ -26,5 +26,5 @@ Python • Java • HTML5 • CSS3 • JavaScript • Git • GitHub
 
 ## 📫 Onde me encontrar
 
-- **LinkedIn:** [in/douglas-mariano-75b473b5](https://www.linkedin.com/in/douglas-mariano-75b473b5)
+- **LinkedIn:** [in/marianodouglas](https://www.linkedin.com/in/marianodouglas)
 - **Instagram:** [@dougs_mariano](https://www.instagram.com/dougs_mariano)
